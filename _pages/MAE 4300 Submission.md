@@ -49,9 +49,13 @@ That's the standard I want to hold myself to. As an engineer, my job isn't done 
 
 #### References
 American Society of Mechanical Engineers. Code of Ethics of Engineers, Society Policy P-15.7. ASME
+
 U.S. House Committee on Transportation and Infrastructure. The Design, Development & Certification of the Boeing 737 MAX, September 2020. Report
+
 U.S. Department of Transportation, Office of Inspector General. Weaknesses in FAA's Certification and Delegation Processes Hindered Its Oversight of the 737 MAX 8, February 23, 2021.
+
 U.S. Senate Committee on Commerce, Science, and Transportation. "Comprehensive Aircraft Certification Reform Legislation Advances to President's Desk," December 22, 2020. Press release
+
 Luegenbiehl Framework, Steps 9 and 10, course handout. Course activity worksheets, Weeks 7 through 9.
 
 ---
